@@ -8,3 +8,6 @@
 
 [NinjaMock](https://ninjamock.com/): design, prototyping and collaboration
 
+[Mobile Design Patterns](https://pttrns.com/): design resources.
+
+[iconmonstr](https://iconmonstr.com/): assets resources.
