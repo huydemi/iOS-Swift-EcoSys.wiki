@@ -1,1 +1,0 @@
-[Development Processes](https://coderschool.quip.com/nqOXA4sWD2HV)
