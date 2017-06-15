@@ -1,11 +1,11 @@
-Getting Started
+### Getting Started
 
 * [Setting Up Your Environment](https://github.com/codepath/ios_guides/wiki/Setup)
 * [Starting a New Project](https://github.com/codepath/ios_guides/wiki/New-Project-%28designers%29)
 * [Common Issues](https://github.com/codepath/ios_guides/wiki/Common-Issues)
 * [Understanding Swift](https://github.com/codepath/ios_guides/wiki/Understanding-Swift)
 
-Creating View Controllers
+### Creating View Controllers
 
 * [Creating Custom View Controllers](https://github.com/codepath/ios_guides/wiki/Creating-Custom-View-Controllers)
 * [Creating a Free Form View Controller](https://github.com/codepath/ios_guides/wiki/Creating-a-Free-Form-View-Controller)
@@ -16,7 +16,7 @@ Creating View Controllers
 * [Custom View Controller Transitions](https://github.com/codepath/ios_guides/wiki/Custom-View-Controller-Transitions)
 * [View Controller Transitions](https://github.com/codepath/ios_guides/wiki/View-Controller-Transitions)
 
-Navigation and Scrolling
+### Navigation and Scrolling
 
 * [Using Modal Transitions](https://github.com/codepath/ios_guides/wiki/Using-Modal-Transitions)
 * [Using Navigation Controllers](https://github.com/codepath/ios_guides/wiki/Using-Navigation-Controllers)
@@ -25,7 +25,7 @@ Navigation and Scrolling
 * [Creating a Custom Navigation Bar](https://github.com/codepath/ios_guides/wiki/Creating-a-Custom-Navigation-Bar)
 * [Creating a Custom Modal Transition](https://github.com/codepath/ios_guides/wiki/Creating-a-Custom-Modal-Transition)
 
-Views
+### Views
 
 * [Adding Views to the Window](https://github.com/codepath/ios_guides/wiki/Adding-Views-to-the-Window)
 * [Creating Nested Views](https://github.com/codepath/ios_guides/wiki/Creating-Nested-Views)
@@ -41,7 +41,7 @@ Views
 * [Moving and Transforming Views with Gestures](https://github.com/codepath/ios_guides/wiki/Moving-and-Transforming-Views-with-Gestures)
 * [Showing a progress HUD](https://github.com/codepath/ios_guides/wiki/Showing-a-progress-HUD)
 
-Responding to User Input
+### Responding to User Input
 
 * [Configure a Button](https://github.com/codepath/ios_guides/wiki/Configure-a-Button)
 * [Using Gesture Recognizers](https://github.com/codepath/ios_guides/wiki/Using-Gesture-Recognizers)
@@ -49,7 +49,7 @@ Responding to User Input
 * [Registering for Text Field Events](https://github.com/codepath/ios_guides/wiki/Registering-for-Text-Field-Events)
 * [Creating a Log In Screen](https://github.com/codepath/ios_guides/wiki/Creating-a-Log-In-Screen)
 
-Common UIViews
+### Common UIViews
 
 * [Using UIScrollView](https://github.com/codepath/ios_guides/wiki/Using-UIScrollView)
 * [Using UIImageView](https://github.com/codepath/ios_guides/wiki/Using-UIImageView)
@@ -68,20 +68,20 @@ Common UIViews
 * [Search Bar Guide](https://github.com/codepath/ios_guides/wiki/Search-Bar-Guide)
 * [Tab Bar Controller Guide](https://github.com/codepath/ios_guides/wiki/Tab-Bar-Controller-Guide)
 
-Unclassified
+### Unclassified
 
 * [Multithreading in iOS](https://github.com/codepath/ios_guides/wiki/Multithreading-in-iOS)
 * [Network Programming](https://github.com/codepath/ios_guides/wiki/Network-Programming)
 * [Passing Data Propagating Events](https://github.com/codepath/ios_guides/wiki/Passing-Data-Propagating-Events)
 * [Polishing a UI Tips and Tools](https://github.com/codepath/ios_guides/wiki/Polishing-a-UI-Tips-and-Tools)
 
-Location & Map
+### Location & Map
 
 * [Location Quickstart](https://github.com/codepath/ios_guides/wiki/Location-Quickstart)
 * [Maps](https://github.com/codepath/ios_guides/wiki/Maps)
 * [Using MapKit](https://github.com/codepath/ios_guides/wiki/Using-MapKit)
 
-Helpful System Utilities
+### Helpful System Utilities
 
 * [Using UIKitDynamics](https://github.com/codepath/ios_guides/wiki/Using-UIKitDynamics)
 * [Calling a Method After Delay](https://github.com/codepath/ios_guides/wiki/Calling-a-Method-After-Delay)
@@ -93,29 +93,29 @@ Helpful System Utilities
 * [Using Git with Terminal](https://github.com/codepath/ios_guides/wiki/Using-Git-with-Terminal)
 * [Asynchronous Queues](https://github.com/codepath/ios_guides/wiki/Asynchronous-Queues)
 
-Notifications
+### Notifications
 
 * [Local Notifications](https://github.com/codepath/ios_guides/wiki/Local-Notifications)
 * Remote Notifications
 
-Schema
+### Schema
 
 * [Local Data Persistence Using Realm](https://github.com/codepath/ios_guides/wiki/Local-Data-Persistence-Using-Realm)
 
-Helpful 3rd Party Libraries
+### Helpful 3rd Party Libraries
 
 * [TTTAttributedLabel](https://github.com/codepath/ios_guides/wiki/TTTAttributedLabel)
 
-App Submission and Testing
+### App Submission and Testing
 
 * [Testing with Testflight](https://github.com/codepath/ios_guides/wiki/Testing-with-Testflight)
 
-CocoaPods
+### CocoaPods
 
 * [CocoaPods](https://github.com/codepath/ios_guides/wiki/CocoaPods)
 * [Using CocoaPods](https://github.com/codepath/ios_guides/wiki/Using-CocoaPods)
 
-Troubleshootings
+### Troubleshootings
 
 * [Debugging Apps](https://github.com/codepath/ios_guides/wiki/Debugging-Apps)
 * [Fixing Xcode](https://github.com/codepath/ios_guides/wiki/Fixing-Xcode)
