@@ -1,1 +1,0 @@
-[CodePath iOS Guides for Designers](https://github.com/codepath/ios_guides/wiki/Designer-Guides)
