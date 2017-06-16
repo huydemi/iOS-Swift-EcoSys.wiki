@@ -1,11 +1,21 @@
 ### Resource and Tutorials
 - [Apple resources](https://developer.apple.com/swift/resources/)
-- [Swift Language / xCode playground /xCode](https://developer.apple.com/swift/resources/)
+  * [Swift Language / xCode playground /xCode](https://developer.apple.com/swift/resources/)
+- [Apple official guides](https://developer.apple.com/library/content/navigation/#section=Resource%20Types&topic=Guides).
+  * [iOS App Programming Guide](https://developer.apple.com/library/content/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html)
+  * [View Programming Guide](https://developer.apple.com/library/content/documentation/WindowsViews/Conceptual/ViewPG_iPhoneOS/Introduction/Introduction.html)
 - [Ray Wenderlich - iOS](https://www.raywenderlich.com/category/ios)
 - [CodePath iOS Guides](https://github.com/codepath/ios_guides/wiki)
 - [CodePath iOS Guides for Designers](https://github.com/codepath/ios_guides/wiki/Designer-Guides)
 - [CodePath iOS Guides for Designers](https://github.com/codepath/ios_guides/wiki/Designer-Guides)
 - [AppCoda](http://www.appcoda.com/)
+- [Notate: Annotated YouTube Lectures](http://www.notatevideo.com/#!/)
+
+### Blogs
+- [NSHipster](http://nshipster.com/). A journal of the overlooked bits in Objective-C and Cocoa. Updated weekly.
+- [objc.io](https://www.objc.io/). A periodical about best practices and advanced techniques.
+- [NSScreencast](http://nsscreencast.com/episodes). Screencasts that implement things on iOS.
+- [Mike Ash's blog](https://www.mikeash.com/pyblog/). There is nothing this guy doesn't know.
 
 ---
 
