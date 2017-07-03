@@ -7,3 +7,6 @@
 - Email
 
 - Skype/Google Hangout
+
+- [Hermes Bot](https://github.com/coderschool/hermesconrad)
+- [Geekbot](https://geekbot.io/)
