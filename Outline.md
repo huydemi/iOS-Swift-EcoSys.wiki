@@ -54,6 +54,8 @@ Libraries
 
 Tools
 
+Auto gen icons: http://appiconmaker.co/
+
 Idea
 
 * **~** FreeMind (http://freemind.sourceforge.net/wiki/index.php/Main_Page)
