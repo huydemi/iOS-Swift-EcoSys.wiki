@@ -50,6 +50,7 @@ Libraries
 * **~** SwiftyJSON (https://github.com/SwiftyJSON/SwiftyJSON)
 * **~** TSMessages (https://github.com/KrauseFx/TSMessages)
 * **~** RxSwift (https://github.com/ReactiveX/RxSwift)
+* **~** Eureka - Elegant iOS form builder in Swift (https://github.com/xmartlabs/Eureka)
 * more from awesome-swift (https://github.com/Wolg/awesome-swift)
 
 Tools
